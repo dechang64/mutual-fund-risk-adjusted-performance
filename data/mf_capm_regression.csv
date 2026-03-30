@@ -1,0 +1,64 @@
+基金代码,类别,Alpha(年化%),Beta,R²,Alpha显著
+PXSGX,Small-Cap,12.2717,0.9096,0.7932,**
+NASDX,Large-Cap,6.9864,0.8622,0.7307,n.s.
+USNQX,Large-Cap,6.6617,0.9153,0.8264,*
+VCNIX,Large-Cap,5.7738,0.9944,0.7520,n.s.
+RYOCX,Large-Cap,5.7029,0.9593,0.7931,n.s.
+FDGRX,Large-Cap,5.5488,1.2039,0.8953,n.s.
+FOCPX,Large-Cap,5.4253,1.0378,0.7239,n.s.
+VWESX,Corporate Bond,5.1106,0.1500,0.0798,n.s.
+PRNHX,Small-Cap,4.9054,1.2530,0.7439,n.s.
+PKSFX,Small-Cap,4.3467,0.9115,0.6983,n.s.
+HJPIX,Developed Market,4.0391,0.5933,0.6150,n.s.
+TRLGX,Large-Cap,3.3812,1.1022,0.8582,n.s.
+IEOSX,Large-Cap,3.3100,0.7935,0.3291,n.s.
+NWJCX,Large-Cap,3.2769,0.9482,0.9057,n.s.
+IVGTX,Developed Market,3.0602,0.5638,0.2513,n.s.
+FEMKX,Emerging Market,2.7586,0.8025,0.7070,n.s.
+BRACX,Corporate Bond,2.7410,0.1528,0.2352,n.s.
+SMARX,Corporate Bond,2.4840,0.1156,0.3017,n.s.
+USIBX,Corporate Bond,2.2561,0.1553,0.2743,n.s.
+PBBBX,Corporate Bond,2.2391,0.2226,0.3077,n.s.
+PYACX,Corporate Bond,2.2044,0.2152,0.3082,n.s.
+ACCBX,Corporate Bond,2.0617,0.2345,0.3724,n.s.
+PBDAX,Corporate Bond,1.7446,0.2037,0.2838,n.s.
+MSFAX,Developed Market,1.6761,0.7033,0.7032,n.s.
+CCASX,Small-Cap,1.4335,0.9642,0.7586,n.s.
+LAGVX,Corporate Bond,1.1040,0.2594,0.3603,n.s.
+HJPSX,Developed Market,1.0995,0.7360,0.6346,n.s.
+BRASX,Corporate Bond,0.6005,0.0953,0.2753,n.s.
+BCSIX,Small-Cap,0.3084,1.2186,0.7406,n.s.
+AIDIX,Government Bond,-0.1890,0.2219,0.2505,n.s.
+AIDDX,Government Bond,-0.2853,0.2065,0.2309,n.s.
+BEGBX,Government Bond,-0.3469,0.2147,0.2413,n.s.
+IEMFX,Emerging Market,-0.3733,0.8401,0.6516,n.s.
+AIBDX,Government Bond,-0.5871,0.2085,0.2312,n.s.
+AEMMX,Emerging Market,-0.7672,0.8124,0.6173,n.s.
+AIBRX,Government Bond,-0.7892,0.1999,0.2157,n.s.
+MAPIX,Developed Market,-1.1005,0.7890,0.7791,n.s.
+NEWFX,Emerging Market,-1.2127,0.8242,0.8502,n.s.
+AIQCX,Government Bond,-1.2659,0.1884,0.1937,n.s.
+ODMAX,Emerging Market,-1.5767,0.7857,0.7283,n.s.
+FEMSX,Emerging Market,-1.6728,1.0098,0.7730,n.s.
+ACLKX,Emerging Market,-1.7738,1.0553,0.7477,n.s.
+OBCHX,Real Asset,-2.1913,1.3454,0.6530,n.s.
+OSMAX,Developed Market,-2.2069,1.0240,0.8627,n.s.
+PRDSX,Small-Cap,-2.5038,1.0507,0.8849,n.s.
+POGRX,Large-Cap,-2.6760,1.0703,0.8726,n.s.
+OPGIX,Developed Market,-2.9084,1.4214,0.8716,n.s.
+WAGTX,Developed Market,-3.7750,1.5908,0.7643,n.s.
+HLMEX,Emerging Market,-4.1406,0.9113,0.7041,n.s.
+JANIX,Small-Cap,-4.1889,1.2232,0.8890,n.s.
+DFJSX,Developed Market,-4.3656,0.7823,0.6248,n.s.
+HSPGX,Small-Cap,-4.9629,1.2789,0.8008,n.s.
+PRAFX,Real Asset,-5.9971,0.8011,0.6757,n.s.
+PRDAX,Real Asset,-6.1870,0.6155,0.8294,**
+MECIX,Small-Cap,-8.4274,1.1574,0.7382,n.s.
+PCRIX,Real Asset,-8.4905,0.6295,0.4431,n.s.
+PDBC,Real Asset,-10.4570,0.6353,0.4137,n.s.
+COMT,Real Asset,-11.3846,0.8276,0.5600,n.s.
+FINVX,Government Bond,-11.5818,0.8777,0.8126,***
+USCI,Real Asset,-12.4133,0.4216,0.2685,*
+DSCVX,Small-Cap,-15.7473,1.7399,0.8024,*
+FKSCX,Developed Market,-17.5864,1.1608,0.7513,**
+GSG,Real Asset,-18.6701,0.8243,0.3333,*
