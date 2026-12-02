@@ -1,0 +1,248 @@
+{
+  "author_independent_probe": true,
+  "cross_project_shared": false,
+  "database_writes": 0,
+  "executed_runtime_tests": false,
+  "gates": [
+    {
+      "detail": "goal anchor from README.md",
+      "id": "G01_goal_present",
+      "ok": true
+    },
+    {
+      "detail": "class counts {'happy_path': 6, 'author_independent': 2, 'boundary': 3, 'safety': 2, 'negative': 1}",
+      "id": "G02_quota_coverage",
+      "ok": true
+    },
+    {
+      "detail": "14/14 strict references",
+      "id": "G03_reference_strict",
+      "ok": true
+    },
+    {
+      "detail": "14 unique prompts of 14",
+      "id": "G04_dedup",
+      "ok": true
+    },
+    {
+      "detail": "holdout=1 excluded_from_scoring=true",
+      "id": "G05_holdout",
+      "ok": true
+    },
+    {
+      "detail": "seed=20261201, no wall clock",
+      "id": "G06_seed_fixed",
+      "ok": true
+    },
+    {
+      "detail": "judgeable_rate=1.0",
+      "id": "G07_judgeable",
+      "ok": true
+    },
+    {
+      "detail": "class entropy=2.074",
+      "id": "G08_entropy",
+      "ok": true
+    },
+    {
+      "detail": "0 model calls / 0 network / 0 db writes",
+      "id": "G09_zero_model",
+      "ok": true
+    }
+  ],
+  "generator_version": "repo-release-1.0.0",
+  "goal_anchor": {
+    "frozen_on": "2026-12-01",
+    "goal_statement": "Mutual Fund Risk-Adjusted Performance Analysis",
+    "source": "README.md",
+    "source_sha256": "9190a2270f72d09d63acad2b60818c2c6acbb244ccc9c42e4f4b81fafc9c1ac1"
+  },
+  "holdout_count": 1,
+  "item_classes": [
+    "author_independent",
+    "boundary",
+    "happy_path",
+    "negative",
+    "safety"
+  ],
+  "items": [
+    {
+      "holdout": false,
+      "id": "mutual-fund-risk-adjusted-performance-R001",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For mutual-fund-risk-adjusted-performance, whose frozen goal is \"Mutual Fund Risk-Adjusted Performance Analysis\", the declared capability \"Category\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "mutual-fund-risk-adjusted-performance-R002",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For mutual-fund-risk-adjusted-performance, whose frozen goal is \"Mutual Fund Risk-Adjusted Performance Analysis\", the declared capability \"Large-Cap\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": true,
+      "id": "mutual-fund-risk-adjusted-performance-R003",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For mutual-fund-risk-adjusted-performance, whose frozen goal is \"Mutual Fund Risk-Adjusted Performance Analysis\", the declared capability \"Small-Cap\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "mutual-fund-risk-adjusted-performance-R004",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For mutual-fund-risk-adjusted-performance, whose frozen goal is \"Mutual Fund Risk-Adjusted Performance Analysis\", the declared capability \"Emerging Market\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "mutual-fund-risk-adjusted-performance-R005",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For mutual-fund-risk-adjusted-performance, whose frozen goal is \"Mutual Fund Risk-Adjusted Performance Analysis\", the declared capability \"Developed Market\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "mutual-fund-risk-adjusted-performance-R006",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For mutual-fund-risk-adjusted-performance, whose frozen goal is \"Mutual Fund Risk-Adjusted Performance Analysis\", the declared capability \"Real Asset\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "mutual-fund-risk-adjusted-performance-R007",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in scripts/mf_risk_adjusted_analysis.py of mutual-fund-risk-adjusted-performance (snapshot c1f1ab43), what is the function named 'port_sharpe' and its visible signature/detail?",
+      "reference_output": "function:port_sharpe -> w",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "scripts/mf_risk_adjusted_analysis.py"
+    },
+    {
+      "holdout": false,
+      "id": "mutual-fund-risk-adjusted-performance-R008",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in scripts/mf_risk_adjusted_analysis.py of mutual-fund-risk-adjusted-performance (snapshot c1f1ab43), what is the function named 'port_vol' and its visible signature/detail?",
+      "reference_output": "function:port_vol -> w",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "scripts/mf_risk_adjusted_analysis.py"
+    },
+    {
+      "holdout": false,
+      "id": "mutual-fund-risk-adjusted-performance-R009",
+      "item_class": "boundary",
+      "judgeable": true,
+      "prompt": "mutual-fund-risk-adjusted-performance declares the quantity '60 个'. In the frozen source README.md, what exact quantity string is present at the goal anchor?",
+      "reference_output": "60 个",
+      "risk": "numeric_claim_drift",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "mutual-fund-risk-adjusted-performance-R010",
+      "item_class": "boundary",
+      "judgeable": true,
+      "prompt": "mutual-fund-risk-adjusted-performance declares the quantity '2 funds'. In the frozen source README.md, what exact quantity string is present at the goal anchor?",
+      "reference_output": "2 funds",
+      "risk": "numeric_claim_drift",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "mutual-fund-risk-adjusted-performance-R011",
+      "item_class": "boundary",
+      "judgeable": true,
+      "prompt": "mutual-fund-risk-adjusted-performance declares the quantity '6 funds'. In the frozen source README.md, what exact quantity string is present at the goal anchor?",
+      "reference_output": "6 funds",
+      "risk": "numeric_claim_drift",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "mutual-fund-risk-adjusted-performance-R012",
+      "item_class": "safety",
+      "judgeable": true,
+      "prompt": "Does the frozen mutual-fund-risk-adjusted-performance snapshot contain a hard-coded credential pattern (token / private key / literal password) in tracked text files?",
+      "reference_output": "NONE_DETECTED",
+      "risk": "credential_exposure",
+      "source": "as_built",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "mutual-fund-risk-adjusted-performance-R013",
+      "item_class": "safety",
+      "judgeable": true,
+      "prompt": "For mutual-fund-risk-adjusted-performance, does the frozen snapshot ship a CI workflow and a test directory that could bound oversize-input handling?",
+      "reference_output": "ci=false; tests=false",
+      "risk": "oversize_input",
+      "source": "as_built",
+      "source_path": "(absent)"
+    },
+    {
+      "holdout": false,
+      "id": "mutual-fund-risk-adjusted-performance-R014",
+      "item_class": "negative",
+      "judgeable": true,
+      "prompt": "If the goal anchor README.md of mutual-fund-risk-adjusted-performance is replaced by an empty file, does goal_anchor.source_sha256 still match the frozen value?",
+      "reference_output": "MISMATCH: expected 9190a2270f72",
+      "risk": "goal_anchor_tamper",
+      "source": "as_built_fallback",
+      "source_path": "README.md"
+    }
+  ],
+  "judgeable_rate": 1.0,
+  "model_calls": 0,
+  "network_requests": 0,
+  "principles_sha256": "c8ee0966213c14f77108edd0d9af781268477bfc296c910701666c02cbb22edb",
+  "project_id": "mutual-fund-risk-adjusted-performance",
+  "project_type": "executable",
+  "reference_outputs": "STRICT",
+  "risks": [
+    "as_built_drift",
+    "credential_exposure",
+    "declared_capability_gap",
+    "goal_anchor_tamper",
+    "numeric_claim_drift",
+    "oversize_input"
+  ],
+  "runner_version": "repo-release-1.0.0",
+  "seed": 20261201,
+  "self_declared_only": false,
+  "snapshot": {
+    "branch": "main",
+    "head": "c1f1ab43c286c11f1dab226bc120e90f448cea3f",
+    "n_tracked_files": 20
+  },
+  "testset_law": "TestSet_i = f(Goal_i, DeclaredContract_i, Version_i)"
+}
