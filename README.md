@@ -1,10 +1,12 @@
 # Mutual Fund Risk-Adjusted Performance Analysis
 
-中国共同基金市场风险调整后绩效研究：基于60个月度数据的实证分析
+**Risk-adjusted performance of the Chinese mutual-fund market: a 60-month empirical study, framed around asset allocation — where does the money go.**
 
 ## Overview
 
 Comprehensive empirical analysis of 63 mutual funds across 7 asset categories over 60 months (Nov 2015 – Oct 2020), evaluating risk-adjusted performance using Sharpe Ratio, Treynor Ratio, Jensen's Alpha, Sortino Ratio, Information Ratio, and M² measure.
+
+> **Positioning:** the contribution is *asset allocation*, not performance ranking per se — the efficient-frontier and category-level results tell a fund manager where the money should go across the seven classes, in the same spirit as the FOMC flows study (dechang64/monetary-policy-lab).
 
 ## Repository Structure
 
