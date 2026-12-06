@@ -120,6 +120,14 @@ with tab3:
 
 
 with tab4:
+    try:
+        from finsdk.fomc import days_until
+        _d = days_until()
+        if _d <= 7:
+            st.warning(f"\u26a1 FOMC decision in {_d} day(s) - use this "
+                       "tab right after the statement lands.")
+    except ImportError:
+        pass
     st.subheader("Tactical tilt after an FOMC shock")
     st.caption("Elasticities imported from our FOMC flows study "
                "(Jarocinski 2024 official shock decomposition, 161 "
