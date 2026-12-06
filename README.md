@@ -4,6 +4,8 @@
 
 ## Overview
 
+**v3 (Dec 2026): new Streamlit product layer — `app.py` "Allocation Studio": fund rankings with filters, category risk/return dashboard, and an executable allocation plan (three schemes from `scripts/allocation_optimizer.py`, manual slider override, CSV export benchmarked against the equal-weight Sharpe 0.1575).** The study is now a working tool, not just a report.
+
 Comprehensive empirical analysis of 63 mutual funds across 7 asset categories over 60 months (Nov 2015 – Oct 2020), evaluating risk-adjusted performance using Sharpe Ratio, Treynor Ratio, Jensen's Alpha, Sortino Ratio, Information Ratio, and M² measure.
 
 > **Positioning:** the contribution is *asset allocation*, not performance ranking per se — the efficient-frontier and category-level results tell a fund manager where the money should go across the seven classes, in the same spirit as the FOMC flows study (dechang64/monetary-policy-lab).
