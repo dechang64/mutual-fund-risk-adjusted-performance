@@ -40,8 +40,9 @@ st.caption("60-month empirical study of 63 Chinese mutual funds across 7 "
            "is judged against it. Contribution: *where the money goes*, "
            "not just who wins.")
 
-tab1, tab2, tab3 = st.tabs(
-    ["🏆 Fund Rankings", "📊 Category Dashboard", "🧮 Allocation Studio"])
+tab1, tab2, tab3, tab4 = st.tabs(
+    ["🏆 Fund Rankings", "📊 Category Dashboard", "🧮 Allocation Studio",
+     "⚡ FOMC Event Response"])
 
 with tab1:
     st.subheader("Comprehensive fund ranking (7 metrics)")
@@ -116,3 +117,54 @@ with tab3:
             "fund-level Sharpe-implied vols (see "
             "scripts/allocation_optimizer.py); refresh with "
             "`python scripts/allocation_optimizer.py` after new data.")
+
+
+with tab4:
+    st.subheader("Tactical tilt after an FOMC shock")
+    st.caption("Elasticities imported from our FOMC flows study "
+               "(Jarocinski 2024 official shock decomposition, 161 "
+               "meetings 2006-2026, month-clustered SEs): CBI shocks "
+               "reallocates portfolios up the risk ladder (+5.28, p=.005) "
+               "and out of government-bond funds (-43.1, p=.037); equal "
+               "MP shocks leave flows unchanged (p=.39-.95). One-SD CBI "
+               "= 1.25bp. About a third of the flow response unwinds "
+               "within two months; the safe rung keeps flowing out at "
+               "57% of the initial rate. ZLB caveat: conventional MP "
+               "shocks lose traction during the ZLB window.")
+    c1, c2 = st.columns(2)
+    shock = c1.selectbox("Shock component",
+                         ["CBI favourable (good economic news)",
+                          "CBI adverse", "MP (conventional)"])
+    sd = c2.slider("Shock size (SD units)", 0.5, 3.0, 1.0, 0.25)
+    LADDER = {"Government Bond": -0.54, "Corporate Bond": -0.10,
+              "Large-Cap": +0.25, "Small-Cap": +0.30,
+              "Developed Market": +0.12, "Emerging Market": +0.15,
+              "Real Asset": +0.05}
+    if shock.startswith("CBI favourable"):
+        tilt = {k: v * sd for k, v in LADDER.items()}
+        note = ("Shift UP the risk ladder: out of safe rungs into risk "
+                "assets. Expect ~1/3 of the tilt to unwind within two "
+                "months; safe-rung outflow persists (57%).")
+    elif shock.startswith("CBI adverse"):
+        tilt = {k: -v * sd for k, v in LADDER.items()}
+        note = ("Down the ladder: rotate into duration/quality. Safe "
+                "rungs keep receiving for at least two months.")
+    else:
+        tilt = {c: 0.0 for c in alloc["category"]}
+        note = ("Conventional MP shocks do NOT move fund flows "
+                "(p=.39-.95): prices adjust, portfolios stay put. Hold "
+                "allocation; rebalance only if CBI moves.")
+    if st.checkbox("ZLB window active (policy rate near zero)") and             shock.startswith("MP"):
+        note += " ZLB active: conventional MP traction further reduced."
+    t = pd.DataFrame([{"category": k, "tactical_tilt_pp": round(v * 100, 1),
+                       "action": "+" if v > 0 else "-" if v < 0 else "="}
+                      for k, v in tilt.items()]).sort_values(
+                          "tactical_tilt_pp", ascending=False)
+    st.dataframe(t, hide_index=True)
+    st.info(note)
+    st.download_button("Download tactical plan (CSV)",
+                       t.to_csv(index=False), "event_tilt.csv", "text/csv")
+    st.caption("Tilt = measured flow response per SD of the official CBI "
+               "shock (-0.54pp gov-bond TNA per 1.25bp), scaled linearly "
+               "in SD units and mapped to your seven categories. "
+               "Tactical, not strategic: re-estimate after each meeting.")
